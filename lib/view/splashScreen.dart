@@ -49,6 +49,7 @@ class _SplashscreenState extends State<Splashscreen> {
           children: [
               Image.asset(
                 IconNames.sada,
+
                 height: 120,
                 // width: 70,
               ),
